@@ -30,7 +30,7 @@ Your build host must install required packages for the Yocto build. Reference th
 ```sh
 mkdir <release>
 cd <release>
-repo init -u https://github.com/cargt/imx_manifest -b wrynose -m cargt-imx-6.18.20-2.0.0.xml
+repo init -u https://github.com/cargt/imx_manifest -b wrynose-6.18.37 -m cargt-imx-6.18.37-2.1.0.xml
 repo sync
 ```
 
@@ -38,10 +38,10 @@ repo sync
 
 ## Examples
 
-To download this release (6.18.20-2.0.0):
+To download this release (6.18.37-2.1.0):
 
 ```sh
-repo init -u https://github.com/cargt/imx_manifest -b wrynose -m cargt-imx-6.18.20-2.0.0.xml
+repo init -u https://github.com/cargt/imx_manifest -b wrynose-6.18.37 -m cargt-imx-6.18.37-2.1.0.xml
 ```
 
 ---
